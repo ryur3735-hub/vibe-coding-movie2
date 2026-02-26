@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Now Playing - Movie Explorer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 네비게이션 -->
+  <header class="nav">
+    <div class="nav-logo">MOVIE<span>PLUS</span></div>
+    <nav class="nav-menu">
+      <div class="nav-menu-item">홈</div>
+      <div class="nav-menu-item">시리즈</div>
+      <div class="nav-menu-item">영화</div>
+      <div class="nav-menu-item">신규 & 인기 콘텐츠</div>
+    </nav>
+    <div class="nav-right">
+      <div style="font-size: 12px; opacity: 0.7;">지금 상영 중</div>
+      <button class="btn-login">로그인</button>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 -->
+  <main class="page">
+    <section class="page-header">
+      <div>
+        <div class="badge">
+          <span>●</span> NOW PLAYING
+        </div>
+        <h1 class="page-title">현재 상영 중인 영화</h1>
+        <p class="page-subtitle">
+          TMDB API에서 실시간으로 가져온 현재 상영작입니다.
+        </p>
+      </div>
+    </section>
+
+    <p id="status" class="status-message">
+      <span class="spinner"></span>
+      현재 상영 중인 영화를 불러오는 중입니다…
+    </p>
+
+    <section id="movieGrid" class="movie-grid">
+      <!-- JS로 영화 카드가 여기에 추가됩니다 -->
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
